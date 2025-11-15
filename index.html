@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Tarjetas Digitales Personalizadas — By Yohanna Ruiz</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg: #f6f3fb;
+  --lila: #9b7bdc;
+  --lila-2: #c7b7f0;
+  --gold: #c79b3d;
+  --card: #ffffff;
+  --muted: #6b6b6b;
+  --shadow: 0 12px 30px rgba(18,12,32,0.08);
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Poppins,system-ui,Segoe UI,Roboto,-apple-system,Arial;background:linear-gradient(180deg,var(--bg),#fff);color:#111}
+.header{background:linear-gradient(90deg,var(--lila-2),#fff);padding:28px 16px;border-bottom:1px solid rgba(0,0,0,0.04)}
+.container{max-width:1100px;margin:0 auto;padding:0 16px}
+.brand{display:flex;align-items:center;gap:14px}
+.logo{width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,#efe6ff,#fff6e6);display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;color:#4a2b6e;font-size:20px;box-shadow:var(--shadow);font-weight:700}
+.title{font-family:'Playfair Display',serif;margin:0;font-size:20px;color:#2f1b3a}
+.lead{margin:6px 0 0;color:var(--muted);font-size:14px}
+.nav{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+.nav a{padding:8px 12px;border-radius:10px;text-decoration:none;color:#3b2b4a;font-weight:600}
+.cta{background:linear-gradient(90deg,var(--lila),#8f6be0);color:white;padding:9px 14px;border-radius:12px;text-decoration:none;font-weight:700;box-shadow:0 8px 24px rgba(155,123,220,0.12)}
+.hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;padding:40px 0}
+.hero h1{font-family:'Playfair Display',serif;font-size:34px;margin:0;color:#342041;line-height:1.02}
+.hero p{color:var(--muted);margin-top:12px;font-size:16px}
+.btns{margin-top:18px;display:flex;gap:12px;flex-wrap:wrap}
+.btn{padding:10px 16px;border-radius:12px;text-decoration:none;font-weight:700}
+.btn.primary{background:linear-gradient(90deg,var(--lila),#8f6be0);color:white;box-shadow:0 8px 20px rgba(143,107,224,0.14)}
+.hero-image{border-radius:16px;overflow:hidden;box-shadow:var(--shadow) }
+.hero-image img{width:100%;height:100%;display:block;object-fit:cover}
+.section{padding:34px 0}
+.section-title{font-family:'Playfair Display',serif;font-size:24px;margin-bottom:8px;color:#342041}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px}
+.card{background:var(--card);border-radius:14px;padding:0;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .18s ease}
+.card:hover{transform:translateY(-6px)}
+.card img{width:100%;height:180px;object-fit:cover}
+.card-body{padding:14px;flex:1;display:flex;flex-direction:column}
+.title-card{font-weight:700;color:#3a2240}
+.desc{color:var(--muted);font-size:14px;margin-top:6px}
+.price{margin-top:auto;font-weight:800;color:var(--lila);font-size:18px}
+.actions{display:flex;gap:10px;margin-top:12px}
+.whatsapp{flex:1;text-align:center;padding:10px;border-radius:10px;background:linear-gradient(90deg,#00c853,#00e676);color:white;text-decoration:none;font-weight:700}
+.details{padding:12px;font-size:13px;color:var(--muted);background:linear-gradient(180deg,#fff,#fff);border-top:1px solid #fbf6ff;border-radius:0 0 12px 12px}
+.contact{display:flex;gap:20px;flex-wrap:wrap;align-items:flex-start}
+.contact .col{flex:1;min-width:260px}
+.contact .contact-form{background:var(--card);padding:16px;border-radius:12px;box-shadow:var(--shadow)}
+.contact input,.contact textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #eee;margin-top:8px;font-size:14px}
+.contact button{margin-top:10px;padding:10px 12px;border-radius:10px;border:none;background:linear-gradient(90deg,var(--lila),#8f6be0);color:white;font-weight:700;cursor:pointer}
+footer{background:#fff;padding:28px 0;border-top:1px solid #efe7f8;margin-top:34px}
+.footer-grid{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center;color:var(--muted);font-size:14px}
+@media (max-width:900px){.hero{grid-template-columns:1fr}.hero-image{height:260px}.hero h1{font-size:26px}.grid{grid-template-columns:repeat(auto-fill,minmax(180px,1fr))}}
+</style>
+</head>
+<body>
+<header class="header">
+  <div class="container">
+    <div class="brand">
+      <div class="logo">DG</div>
+      <div>
+        <div class="title">Tarjetas Digitales Personalizadas — By Yohanna Ruiz</div>
+        <div class="lead">Diseños digitales únicos para cada ocasión especial</div>
+      </div>
+    </div>
+    <nav class="nav" style="margin-top:14px">
+      <a href="#catalogo">Catálogo</a>
+      <a href="#precios">Precios</a>
+      <a href="#contacto">Contacto</a>
+      <a class="cta" href="#contacto">Encargar mi tarjeta personalizada</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <section class="hero section" id="inicio">
+    <div>
+      <h1>Diseños digitales únicos para cada ocasión especial</h1>
+      <p class="lead">Tarjetas elegantes y personalizadas para cumpleaños, bodas, 15 años, celebraciones escolares y más. Contáctame por WhatsApp para tu diseño.</p>
+      <div class="btns">
+        <a class="btn primary" href="#catalogo">Ver catálogo</a>
+        <a class="btn" href="#contacto">Contactar</a>
+      </div>
+      <div style="margin-top:12px;color:var(--muted);font-size:14px">Instagram: <a href="https://www.instagram.com/tarjetas_digitales" target="_blank" style="color:var(--lila);text-decoration:none">@tarjetas_digitales</a></div>
+    </div>
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1545235617-9465d1e0f1d1?auto=format&fit=crop&w=1200&q=80" alt="Tarjetas elegantes">
+    </div>
+  </section>
+
+  <section id="catalogo" class="section">
+    <h2 class="section-title">Catálogo por ocasión</h2>
+    <p class="lead">Selecciona la categoría y encarga la tarjeta directamente por WhatsApp.</p>
+
+    <div class="grid" style="margin-top:18px">
+      <!-- Cumpleaños -->
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1589712230074-d0bb1639a4b2?auto=format&fit=crop&w=1200&q=80" alt="Cumpleaños">
+        <div class="card-body">
+          <div class="title-card">🎂 Cumpleaños</div>
+          <div class="desc">Diseños coloridos y personalizados con nombre y edad.</div>
+          <div class="price">Bs. 15</div>
+          <div class="actions">
+            <a class="whatsapp" href="https://wa.me/59168957900?text=Hola!%20Quisiera%20una%20tarjeta%20de%20Cumpleaños.%20Me%20interesa%20el%20diseño%20personalizado." target="_blank">Encargar mi tarjeta personalizada</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Bodas -->
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1517520287167-4bbf64a00d66?auto=format&fit=crop&w=1200&q=80" alt="Bodas">
+        <div class="card-body">
+          <div class="title-card">💍 Bodas</div>
+          <div class="desc">Diseños románticos y sofisticados para acompañar tu unión.</div>
+          <div class="price">Bs. 20</div>
+          <div class="actions">
+            <a class="whatsapp" href="https://wa.me/59168957900?text=Hola!%20Quiero%20una%20tarjeta%20para%20Boda%20personalizada." target="_blank">Encargar mi tarjeta personalizada</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 15 años -->
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1602762084516-d81f0c75b15d?auto=format&fit=crop&w=1200&q=80" alt="15 años">
+        <div class="card-body">
+          <div class="title-card">👑 Fiestas de 15 años</div>
+          <div class="desc">Invitaciones glamorosas y personalizadas para la quinceañera.</div>
+          <div class="price">Bs. 20</div>
+          <div class="actions">
+            <a class="whatsapp" href="https://wa.me/59168957900?text=Hola!%20Necesito%20una%20invitaci%C3%B3n%20de%2015%20años." target="_blank">Encargar mi tarjeta personalizada</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Día del Padre -->
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1523978591478-c753949ff840?auto=format&fit=crop&w=1200&q=80" alt="Día del Padre">
+        <div class="card-body">
+          <div class="title-card">👨‍👧 Día del Padre</div>
+          <div class="desc">Tarjetas elegantes o divertidas con dedicatorias únicas para papá.</div>
+          <div class="price">Bs. 17</div>
+          <div class="actions">
+            <a class="whatsapp" href="https://wa.me/59168957900?text=Hola!%20Quiero%20una%20tarjeta%20para%20el%20D%C3%ADa%20del%20Padre." target="_blank">Encargar mi tarjeta personalizada</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Día de la Madre -->
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1520880867055-1e30d1cb001c?auto=format&fit=crop&w=1200&q=80" alt="Día de la Madre">
+        <div class="card-body">
+          <div class="title-card">👩‍👧 Día de la Madre</div>
+          <div class="desc">Estilo floral y cálido para expresar todo tu cariño.</div>
+          <div class="price">Bs. 18</div>
+          <div class="actions">
+            <a class="whatsapp" href="https://wa.me/59168957900?text=Hola!%20Quiero%20una%20tarjeta%20para%20el%20D%C3%ADa%20de%20la%20Madre." target="_blank">Encargar mi tarjeta personalizada</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Día del Niño -->
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1588776814546-1d30b0b9b6b1?auto=format&fit=crop&w=1200&q=80" alt="Día del Niño">
+        <div class="card-body">
+          <div class="title-card">👧 Día del Niño</div>
+          <div class="desc">Colores vivos y personajes divertidos para los más pequeños.</div>
+          <div class="price">Bs. 15</div>
+          <div class="actions">
+            <a class="whatsapp" href="https://wa.me/59168957900?text=Hola!%20Necesito%20una%20tarjeta%20para%20el%20D%C3%ADa%20del%20Ni%C3%B1o." target="_blank">Encargar mi tarjeta personalizada</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Día del Maestro -->
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=80" alt="Día del Maestro">
+        <div class="card-body">
+          <div class="title-card">📚 Día del Maestro</div>
+          <div class="desc">Diseños de agradecimiento y reconocimiento para docentes.</div>
+          <div class="price">Bs. 17</div>
+          <div class="actions">
+            <a class="whatsapp" href="https://wa.me/59168957900?text=Hola!%20Me%20interesa%20una%20tarjeta%20para%20el%20D%C3%ADa%20del%20Maestro." target="_blank">Encargar mi tarjeta personalizada</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Día del Estudiante -->
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=1200&q=80" alt="Día del Estudiante">
+        <div class="card-body">
+          <div class="title-card">🎒 Día del Estudiante</div>
+          <div class="desc">Diseños divertidos y coloridos para celebrar logros estudiantiles.</div>
+          <div class="price">Bs. 15</div>
+          <div class="actions">
+            <a class="whatsapp" href="https://wa.me/59168957900?text=Hola!%20Quisiera%20una%20tarjeta%20para%20el%20D%C3%ADa%20del%20Estudiante." target="_blank">Encargar mi tarjeta personalizada</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Graduaciones -->
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1200&q=80" alt="Graduaciones">
+        <div class="card-body">
+          <div class="title-card">🎓 Graduaciones</div>
+          <div class="desc">Estilo elegante con birrete y fotos para recordar ese gran logro.</div>
+          <div class="price">Bs. 18</div>
+          <div class="actions">
+            <a class="whatsapp" href="https://wa.me/59168957900?text=Hola!%20Estoy%20interesado%20en%20una%20tarjeta%20de%20Graduaci%C3%B3n." target="_blank">Encargar mi tarjeta personalizada</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Halloween -->
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231?auto=format&fit=crop&w=1200&q=80" alt="Halloween">
+        <div class="card-body">
+          <div class="title-card">🎃 Halloween</div>
+          <div class="desc">Invitaciones temáticas y divertidas para fiestas de disfraces.</div>
+          <div class="price">Bs. 16</div>
+          <div class="actions">
+            <a class="whatsapp" href="https://wa.me/59168957900?text=Hola!%20Quiero%20una%20invitaci%C3%B3n%20de%20Halloween." target="_blank">Encargar mi tarjeta personalizada</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Eventos escolares -->
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1509057199576-632a47484ece?auto=format&fit=crop&w=1200&q=80" alt="Eventos escolares">
+        <div class="card-body">
+          <div class="title-card">🏫 Eventos escolares</div>
+          <div class="desc">Invitaciones y recordatorios para ferias, actos y actividades escolares.</div>
+          <div class="price">Bs. 17</div>
+          <div class="actions">
+            <a class="whatsapp" href="https://wa.me/59168957900?text=Hola!%20Me%20gustar%C3%ADa%20tarjetas%20para%20eventos%20escolares." target="_blank">Encargar mi tarjeta personalizada</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="details" style="margin-top:18px">
+      <strong>Nota:</strong> Cada diseño incluye 1 revisión simple. Cambios adicionales se cotizan según complejidad. Entrega digital en JPG/PNG. Pagos por depósito o transferencia (coordinar por WhatsApp).
+    </div>
+  </section>
+
+  <section id="precios" class="section">
+    <h2 class="section-title">Precios</h2>
+    <p class="lead">Precios sugeridos por tipo de tarjeta (en Bolivianos - Bs).</p>
+    <ul style="color:var(--muted);margin-top:10px">
+      <li>Tarjeta Digital Básica – <strong>Bs. 15</strong></li>
+      <li>Tarjeta Animada – <strong>Bs. 18</strong></li>
+      <li>Tarjeta Premium (con video o música) – <strong>Bs. 20</strong></li>
+      <li>Paquete 3 tarjetas personalizadas – <strong>Bs. 45</strong></li>
+    </ul>
+  </section>
+
+  <section id="contacto" class="section">
+    <h2 class="section-title">Contacto</h2>
+    <div class="contact">
+      <div class="col">
+        <p class="lead">¿Listo para encargar tu tarjeta? Escríbeme por WhatsApp o usa el formulario.</p>
+        <div style="margin-top:12px">
+          <a class="cta" href="https://wa.me/59168957900?text=Hola!%20Quiero%20informaci%C3%B3n%20sobre%20tarjetas%20digitales." target="_blank">Encargar mi tarjeta personalizada</a>
+        </div>
+        <div style="margin-top:12px;color:var(--muted)">WhatsApp: <strong>+591 68957900</strong></div>
+        <div style="margin-top:6px;color:var(--muted)">Instagram: <a href="https://www.instagram.com/tarjetas_digitales" target="_blank" style="color:var(--lila);text-decoration:none">@tarjetas_digitales</a></div>
+      </div>
+      <div class="col">
+        <div class="contact-form">
+          <label>Nombre</label>
+          <input type="text" id="name" placeholder="Tu nombre">
+          <label>Correo (opcional)</label>
+          <input type="email" id="email" placeholder="tu@email.com">
+          <label>Mensaje</label>
+          <textarea id="message" rows="4" placeholder="Escribe tu pedido o consulta..."></textarea>
+          <button onclick="sendForm()">Enviar mensaje por WhatsApp</button>
+          <p style="color:var(--muted);font-size:13px;margin-top:8px">Al enviar se abrirá WhatsApp con tu mensaje listo para confirmar el pedido.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container footer-grid">
+    <div>© 2025 Tarjetas Digitales Personalizadas — By Yohanna Ruiz</div>
+    <div>Instagram: <a href="https://www.instagram.com/tarjetas_digitales" target="_blank" style="color:var(--lila);text-decoration:none">@tarjetas_digitales</a></div>
+  </div>
+</footer>
+
+<script>
+function sendForm(){
+  const name = encodeURIComponent(document.getElementById('name').value || 'Sin nombre');
+  const email = encodeURIComponent(document.getElementById('email').value || '');
+  const message = encodeURIComponent(document.getElementById('message').value || 'Hola, me interesa una tarjeta personalizada.');
+  const text = `Hola!%20Me%20interesa%20una%20tarjeta%20personalizada.%20Nombre:%20${name}%20Correo:%20${email}%20Mensaje:%20${message}`;
+  const url = 'https://wa.me/59168957900?text=' + text;
+  window.open(url, '_blank');
+}
+</script>
+
+</body>
+</html>
